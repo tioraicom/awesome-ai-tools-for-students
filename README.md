@@ -140,6 +140,7 @@ Where what you learn goes, so it is findable in the exam term.
 - **[Glasp](https://glasp.co/)** — Highlights across the web collected in one place and exportable to your notes. `Freemium` `Web` `Browser Extension`
 - **[Heptabase](https://heptabase.com/)** — Puts notes on a whiteboard so you can see how ideas connect. `Paid` `Web` `Windows` `macOS` `iOS`
 - **[Mem](https://get.mem.ai/)** — Notes that surface themselves later instead of waiting to be filed. `Freemium` `Web` `iOS`
+- **[ReMynd](https://remyndai.com/)** — macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. `Freemium` `macOS`
 - **[Notion](https://www.notion.com/)** — Notes, databases, and coursework tracking in one place, with a generous student plan. `Freemium` `Web` `Windows` `macOS` `iOS` `Android`
 - **[Obsidian](https://obsidian.md/)** — Local Markdown files you own, linked into a graph you can navigate. `Freemium` `Windows` `macOS` `Linux` `iOS` `Android`
 - **[Reflect](https://reflect.app/)** — Daily notes with backlinks, aimed at capture speed over structure. `Paid` `Web` `macOS` `iOS`
